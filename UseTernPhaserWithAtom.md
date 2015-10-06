@@ -51,7 +51,7 @@ You can set some parameters in the newly opened tab and click on save and restar
   "ecmaVersion": 5,
   "libs": ["browser"],
   "plugins": {
-    "phaser" {}
+    "phaser": {}
   }
 }
 ```
